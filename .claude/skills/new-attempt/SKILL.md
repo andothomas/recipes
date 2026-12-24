@@ -22,7 +22,7 @@ An attempt is one cooking session of an existing recipe, kept forever as an offs
    date: <today, YYYY-MM-DD>
    branch: attempt/<slug>/<descriptor>
    summary: <one line: what is being tried>
-   verdict: Open — cooking in progress.
+   verdict: Open. Cooking in progress.
    ---
    <what's being changed this session and why>
    ```
