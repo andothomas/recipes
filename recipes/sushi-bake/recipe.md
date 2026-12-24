@@ -64,12 +64,8 @@ Fold the shredded salmon and krab with the cream cheese, 1/3 cup Kewpie, 0.5 tbs
 ### Assemble
 Press the rice into a 9×13 baking dish in an even layer, a bit over 1/2 inch thick, firmly enough to hold a scoop but not packed solid. Spread the topping over it edge to edge.
 
-![The assembled pan, topping spread to the edges](photos/assembled.jpg)
-
 ### Bake and broil
 Bake at 380°F for 10 minutes, then broil for 2–3 minutes until the top spots brown.
-
-![The top after the broil, browned in spots](photos/broiled.jpg)
 
 ### Or bake it later
 If the pan can't go in right away, let it stand uncovered for 10–15 minutes, cover tightly with foil, and refrigerate for up to 24 hours. Under an hour, it can wait covered on the counter and bake as above with a couple of extra minutes. From the fridge, bake at 380°F for 20 minutes with the foil on, then uncover and broil 2–3 minutes.
