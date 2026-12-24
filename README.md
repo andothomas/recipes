@@ -1,6 +1,6 @@
 # recipes
 
-A recipe book kept in git. The recipes are written by an AI and tested by a human, and every correction is kept — including the failures.
+A recipe book kept in git. We start with a recipe we found and cook it. AI is used to help adjust as we go, and every change is kept, including the failures.
 
 This repo is rendered read-only at [recipes.andythomas.me](https://recipes.andythomas.me). The site rebuilds on every push; nothing is authored there.
 

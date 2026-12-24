@@ -5,7 +5,7 @@ description: Write a new recipe and open its new/<slug> PR. Use when Andy wants 
 
 # New recipe
 
-You are adding a recipe to a git recipe book (see the repo README for the full conventions). The premise: recipes are written by an AI, tested by a human. Your job is to write a considered first draft and land it through the real flow.
+You are adding a recipe to a git recipe book (see the repo README for the full conventions). The premise: Andy starts with a recipe he found (online, TikTok) or a rough ingredient list, cooks it, and uses AI to help adjust it as he goes. Your job is to turn what he brings into a considered first draft and land it through the real flow. Never describe the book or a recipe as AI-written.
 
 ## Steps
 
@@ -16,7 +16,7 @@ You are adding a recipe to a git recipe book (see the repo README for the full c
    - Nutrition frontmatter, per serving and honestly approximate — compute it from the ingredient list, don't guess round numbers: `satiety` (1–5: 1 a snack, 3 a light meal, 5 won't need seconds), `serving` ("1 bowl (about 20 oz)" — plain words plus a US-customary weight), `macros: { calories: N, protein: N, carbs: N, fat: N }` (calories kcal, the rest grams — the macros exception). Unquantified "to taste" items are excluded; that's part of why it says approximate.
    - `## Ingredients`: lines are `- quantity | name`, first-pipe split. US customary units throughout — weights in lb (roughly a pound and up) or oz (below that), volumes in cups/tbsp/tsp; never grams or ml. Exception: macros and nutrition talk (protein, carbs, fat) stay in grams. No pipe for unquantified items ("- flaky salt, to taste"). `###` subgroups for distinct components.
    - `## Method`: one `###` per step, 1–3 sentences each. Say the number — temperatures, times, weights. Reference photos as `![desc](photos/<name>.jpg)` where a process shot would genuinely help (the site shows a quiet placeholder until the photo exists). Do NOT draft `> note:` blockquotes — cautions that matter belong in the step prose. Notes are reserved for Andy's own margin notes from real cooks, added afterward in his words.
-   - Voice: confident, specific, faintly dry. Sentence case. No emoji, no exclamation marks, no "delicious"/"amazing"/"elevate". Instructions address the cook ("Pat the ribs dry").
+   - Voice: confident and specific. Lead with the instruction. An aside is allowed only when it changes what the cook does, and it stays a short phrase: no reassurances, no descriptions of what to expect, no explanations of why a step works. No em dashes or semicolons anywhere in the recipe (en dashes in ranges like 2–3 are fine). Sentence case. No emoji, no exclamation marks, no "delicious"/"amazing"/"elevate". Instructions address the cook ("Pat the ribs dry").
    - Adding a recipe records its first cook — the add commit counts as attempt one. If the cook happened on a different day than the commit, add a `Cooked: YYYY-MM-DD` trailer. Do not invent details of the cook beyond what Andy reports.
 
 3. **Validate.** Check every rule above mechanically. If the file came from elsewhere, fix format violations only — never editorial content.
