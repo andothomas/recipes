@@ -2,12 +2,13 @@
 
 A recipe book kept in git. We start with a recipe we found and cook it. AI is used to help adjust as we go, and every change is kept, including the failures.
 
-This repo is rendered read-only at [recipes.andythomas.me](https://recipes.andythomas.me). The site rebuilds on every push; nothing is authored there.
+This repo is rendered read-only at [recipes.andythomas.me](https://recipes.andythomas.me). The site rebuilds on every push and whenever a PR's `cooking` label changes; nothing is authored there.
 
 ## How the book works
 
 - **main is the book.** `recipes/<slug>/recipe.md` on main is the current version of a recipe.
-- **A branch is a cooking session.** `new/<slug>` births a recipe; `attempt/<slug>/<descriptor>` is a repeat attempt at one (e.g. `attempt/short-ribs/crispier-skin`). An open branch means dinner is in progress.
+- **A branch is a cooking session.** `new/<slug>` births a recipe; `attempt/<slug>/<descriptor>` is a repeat attempt at one (e.g. `attempt/short-ribs/crispier-skin`). Its PR opens before the cook, so the recipe can be reviewed first.
+- **The `cooking` label means dinner is in progress.** An open branch is up next. Add the label to its PR when the cook starts and the site moves it to on the stove; merging takes it off.
 - **Every branch merges.** Attempts land on main via PR with a true merge commit — even failed ones. A failed attempt merges its journal and verdict without touching the recipe. Squash and rebase merges are disabled; the offshoot shape is the record.
 - **Every change states its reason,** commit-message style: "Cut sugar to 1 tbsp — sauce was cloying".
 - Branches outside `new/` and `attempt/` are ignored by the site.
@@ -81,7 +82,7 @@ Open attempt/short-ribs/crispier-skin — dry brine 12h
 Cooked: 2026-07-24
 ```
 
-The site counts attempts by distinct `Cooked:` dates and shows the most recent as "last cooked". A recipe enters the book cooked once: its add commit counts as attempt one even without a trailer. If the first cook happened on a different day than the commit, put a `Cooked:` trailer on the add commit.
+The site counts attempts by distinct `Cooked:` dates and shows the most recent as "last cooked". A recipe enters the book cooked once: its add commit counts as attempt one even without a trailer. If the first cook happens on a different day than the add commit, put a `Cooked:` trailer on a later commit on the same `new/` branch, and that date counts instead.
 
 ## Versions
 
@@ -91,5 +92,5 @@ When a recipe feels canonical, tag the merge commit `<slug>/v1`, `<slug>/v2`, �
 
 Two Claude skills drive the whole flow so the format never drifts:
 
-- `/new-recipe` — interview about the dish, write `recipe.md`, open the `new/<slug>` PR.
-- `/new-attempt` — open the branch, scaffold the journal, record the cook, open the PR.
+- `/new-recipe` — interview about the dish, write `recipe.md`, open the `new/<slug>` PR for review, label it when the cook starts.
+- `/new-attempt` — open the branch and PR, scaffold the journal, label it when the cook starts, record the cook.

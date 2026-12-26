@@ -5,11 +5,23 @@ on:
     branches-ignore:
       - 'renovate/**'
   delete:
+  # The site shows a recipe as on the stove while its PR carries the "cooking"
+  # label. Label changes aren't pushes, so they need their own trigger.
+  pull_request:
+    types: [opened, reopened, closed, labeled, unlabeled]
 
 jobs:
   dispatch:
-    # `delete` events can't be branch-filtered above, so gate renovate here too
-    if: github.event_name == 'push' || !startsWith(github.event.ref, 'renovate/')
+    # `delete` events can't be branch-filtered above, so gate renovate here too.
+    # PR events count only for the book's own recipe branches (forks get no
+    # secrets), and of the labels only "cooking" changes the site.
+    if: >-
+      github.event_name == 'push' ||
+      (github.event_name == 'delete' && !startsWith(github.event.ref, 'renovate/')) ||
+      (github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (startsWith(github.head_ref, 'new/') || startsWith(github.head_ref, 'attempt/')) &&
+      (!github.event.label || github.event.label.name == 'cooking'))
     runs-on: ubuntu-latest
     steps:
       - name: Dispatch to recipes-site
