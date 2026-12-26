@@ -17,7 +17,7 @@ You are adding a recipe to a git recipe book (see the repo README for the full c
    - `## Ingredients`: lines are `- quantity | name`, first-pipe split. US customary units throughout — weights in lb (roughly a pound and up) or oz (below that), volumes in cups/tbsp/tsp; never grams or ml. Exception: macros and nutrition talk (protein, carbs, fat) stay in grams. No pipe for unquantified items ("- flaky salt, to taste"). `###` subgroups for distinct components.
    - `## Method`: one `###` per step, 1–3 sentences each. Say the number — temperatures, times, weights. Reference photos as `![desc](photos/<name>.jpg)` where a process shot would genuinely help (the site shows a quiet placeholder until the photo exists). Do NOT draft `> note:` blockquotes — cautions that matter belong in the step prose. Notes are reserved for Andy's own margin notes from real cooks, added afterward in his words.
    - Voice: confident and specific. Lead with the instruction. An aside is allowed only when it changes what the cook does, and it stays a short phrase: no reassurances, no descriptions of what to expect, no explanations of why a step works. No em dashes or semicolons anywhere in the recipe (en dashes in ranges like 2–3 are fine). Sentence case. No emoji, no exclamation marks, no "delicious"/"amazing"/"elevate". Instructions address the cook ("Pat the ribs dry").
-   - Adding a recipe records its first cook — the add commit counts as attempt one. If the cook happened on a different day than the commit, add a `Cooked: YYYY-MM-DD` trailer. Do not invent details of the cook beyond what Andy reports.
+   - Adding a recipe records its first cook — the add commit counts as attempt one. If the cook happens on a different day than the add commit, put a `Cooked: YYYY-MM-DD` trailer on the commit that records it, and that date counts instead. Do not invent details of the cook beyond what Andy reports.
 
 3. **Validate.** Check every rule above mechanically. If the file came from elsewhere, fix format violations only — never editorial content.
 
@@ -30,14 +30,20 @@ You are adding a recipe to a git recipe book (see the repo README for the full c
    git push -u origin new/<slug>
    gh pr create --title "Add <title>" --body "<one line on the dish and what the first cook should answer>"
    ```
-   Do NOT merge on your own. An open `new/*` branch means the recipe is on the stove — the site gives it a full preview page, a clickable card, and the gold tip of the landing tree. The first cook happens while the branch is open: photos and fixes land as branch commits, and a commit from the session carries the `Cooked:` trailer when the cook date differs from the add commit.
+   Do NOT merge on your own. An open `new/*` branch is up next: the site gives it a full preview page and a clickable card, so Andy can review the recipe before the cook. Changes from the review land as branch commits.
+
+   When Andy starts cooking, and not before, label the PR. That puts the recipe on the stove, with the landing page's hero and the gold tip of the tree:
+   ```
+   gh pr edit <N> --add-label cooking
+   ```
+   The first cook happens while the branch is open: photos and fixes land as branch commits, and a commit from the session carries the `Cooked:` trailer when the cook date differs from the add commit. If the cook is called off, take the label back off with `--remove-label cooking`.
 
    When Andy calls it, merge with a true merge commit (never squash/rebase). The merge body's first line becomes the event label on the site's live tree, so it must say what happened:
    ```
    gh pr merge <N> --merge --subject "Merge pull request #<N> from andothomas/new/<slug>" --body "Add <title>"
    ```
 
-5. Tell Andy the PR URL and what the first cook should pay attention to.
+5. Tell Andy the PR URL, that the recipe is up next until the PR is labelled, and what the first cook should pay attention to.
 
 ## Photos
 
