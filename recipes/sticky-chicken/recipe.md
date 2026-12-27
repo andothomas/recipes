@@ -1,39 +1,39 @@
 ---
 title: Sweet sticky chicken rice with broccoli
-lede: Bite-size chicken breast cooked in its own soy, honey, and garlic marinade until the glaze clings, over brown jasmine rice with roasted broccoli. One batch makes 12 bowls at about 44 grams of protein each.
+lede: Bite-size chicken breast cooked in its own soy, honey, and garlic marinade until the glaze clings, over brown jasmine rice with roasted broccoli. A single batch makes 6 bowls at about 44 grams of protein each.
 eyebrow: MEAL PREP / BOWLS
 tags: [meal-prep, chicken, high-protein]
-serves: "12"
-total_time: "1h 15m"
+serves: "6"
+total_time: "1h"
 hero: photos/hero.jpg
 satiety: 4
 serving: "1 bowl (about 16 oz)"
-macros: { calories: 570, protein: 44, carbs: 74, fat: 11 }
+macros: { calories: 565, protein: 44, carbs: 74, fat: 10 }
 ---
 
 ## Ingredients
 
 ### Chicken
-- 4 lb | boneless skinless chicken breast
-- 3/4 cup | soy sauce
-- 1/4 cup | oyster sauce
-- 12 cloves | garlic, minced
-- 6.5 tbsp | brown sugar
-- 1/4 cup | honey
-- 1/4 cup | rice vinegar
-- 4 tsp | toasted sesame oil
-- 1 tbsp | neutral oil
+- 2 lb | boneless skinless chicken breast
+- 6 tbsp | soy sauce
+- 2 tbsp | oyster sauce
+- 6 cloves | garlic, minced
+- 3.25 tbsp | brown sugar
+- 2 tbsp | honey
+- 2 tbsp | rice vinegar
+- 1 tsp | toasted sesame oil
+- 1.5 tsp | neutral oil
 
 ### Rice
-- 4 cups | brown jasmine rice, dry
+- 2 cups | brown jasmine rice, dry
 
 ### Broccoli
-- 4 lb | broccoli crowns
-- 2 tbsp | olive oil
+- 2 lb | broccoli crowns
+- 1 tbsp | olive oil
 - salt, to taste
 
 ### To finish
-- 2 bunches | green onions, sliced
+- 1 bunch | green onions, sliced
 - toasted sesame seeds, optional
 
 ## Method
@@ -45,13 +45,13 @@ Rinse the rice, then cook it on the brown rice cycle or according to package dir
 Cut the chicken into bite-size pieces. Stir together the soy sauce, oyster sauce, garlic, brown sugar, honey, rice vinegar, and sesame oil in a large bowl. Add the chicken, turn to coat, and marinate for 15 minutes.
 
 ### Roast the broccoli
-Cut the broccoli into florets and toss with the olive oil and salt. Spread in a single layer across 2–3 sheet pans and roast for about 20 minutes until the edges brown.
+Cut the broccoli into florets and toss with the olive oil and salt. Spread in a single layer on a large sheet pan, using 2–3 pans for a doubled batch, and roast for about 20 minutes until the edges brown.
 
-### Cook the chicken in batches
-Heat half the neutral oil in a large skillet over medium. Add half the chicken with half the marinade and cook, stirring now and then, until the pieces read 165°F, then lift them out.
+### Cook the chicken
+Heat the neutral oil in a large skillet over medium. Add the chicken with all the marinade and cook, stirring now and then, until the pieces read 165°F, then lift them out. Cook a doubled batch in two rounds, half the oil, chicken, and marinade at a time.
 
 ### Reduce the glaze
-Boil the marinade left in the skillet until it coats a spoon, then toss the chicken back in. Repeat with the rest of the neutral oil, chicken, and marinade.
+Boil the marinade left in the skillet until it coats a spoon, then toss the chicken back in.
 
 ### Build the bowls
 Divide the rice among bowls. Top with the chicken, broccoli, green onions, and sesame seeds.
