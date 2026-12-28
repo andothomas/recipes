@@ -8,7 +8,7 @@ total_time: "1h"
 hero: photos/hero.jpg
 satiety: 4
 serving: "1 wrap plus extra salad (about 16 oz)"
-macros: { calories: 420, protein: 49, carbs: 39, fat: 10 }
+macros: { calories: 425, protein: 49, carbs: 40, fat: 10 }
 ---
 
 ## Ingredients
@@ -20,6 +20,7 @@ macros: { calories: 420, protein: 49, carbs: 39, fat: 10 }
 - 1/4 cup | parsley, chopped
 - 5 tbsp | dill, chopped
 - 6 cloves | garlic, minced
+- 2 tbsp | tomato paste
 - 1.5 tsp | ground cumin
 - 2 tsp | smoked paprika
 - 2 tsp | garlic powder
@@ -51,7 +52,7 @@ macros: { calories: 420, protein: 49, carbs: 39, fat: 10 }
 ## Method
 
 ### Mix the kefta
-Heat the oven to 400°F. Squeeze the chopped yellow onion and bell pepper dry in paper towels. Combine them with the chicken, parsley, dill, garlic, spices, salt, pepper, and olive oil, and mix by hand for 2–3 minutes until sticky.
+Heat the oven to 400°F. Squeeze the chopped yellow onion and bell pepper dry in paper towels. Combine them with the chicken, parsley, dill, garlic, tomato paste, spices, salt, pepper, and olive oil, and mix by hand for 2–3 minutes until sticky.
 
 ### Press and score
 Press the mixture onto a sheet pan in a rectangle 1/2 inch thick, using two pans for a doubled batch. Score into 1-inch strips.
