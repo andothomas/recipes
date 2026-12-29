@@ -27,6 +27,7 @@ macros: { calories: 425, protein: 49, carbs: 40, fat: 10 }
 - 1 tbsp | salt
 - 2 tsp | black pepper
 - 1 tbsp | olive oil
+- salt, for the top
 
 ### Tzatziki
 - 2 cups | plain nonfat Greek yogurt
@@ -55,10 +56,10 @@ macros: { calories: 425, protein: 49, carbs: 40, fat: 10 }
 Heat the oven to 400°F. Squeeze the chopped yellow onion and bell pepper dry in paper towels. Combine them with the chicken, parsley, dill, garlic, tomato paste, spices, salt, pepper, and olive oil, and mix by hand for 2–3 minutes until sticky.
 
 ### Press and score
-Press the mixture onto a sheet pan in a rectangle 1/2 inch thick, using two pans for a doubled batch. Score into 1-inch strips.
+Press the mixture onto a sheet pan in a rectangle 1/2 inch thick, using two pans for a doubled batch. Score into 1-inch strips, then sprinkle the top with salt.
 
 ### Bake and broil
-Bake for 12–15 minutes, then broil for 2–5 minutes until the top is golden and the chicken reads 165°F. With two pans, swap them halfway through the bake and broil one at a time.
+Bake for 12–15 minutes, then broil for 2–5 minutes until the top is golden. If juice pools in the pan, pour it off and broil for 2 more minutes, until the chicken reads 165°F. With two pans, swap them halfway through the bake and broil one at a time.
 
 ### Make the tzatziki
 Squeeze the grated cucumber dry in paper towels. Stir it into the yogurt with the garlic, lemon juice, dill, olive oil, and salt, then refrigerate until serving.
@@ -67,7 +68,7 @@ Squeeze the grated cucumber dry in paper towels. Stir it into the yogurt with th
 Toss the cabbage, red onion, chilies, parsley, and dill with the lemon juice. Salt to taste.
 
 ### Crisp the bread and wrap
-Toast each lavash in a dry skillet over medium-high until it spots brown. Spread with tzatziki, add 1–2 kefta strips, top with salad, and roll it up tight. Serve the extra salad alongside.
+Bake the lavash at 400°F on a sheet pan for 2–3 minutes, until it spots brown but still bends. Spread with tzatziki, add 1–2 kefta strips, top with salad, and roll it up tight. Serve the extra salad alongside.
 
 ### Store the rest
 Refrigerate the kefta, tzatziki, and salad in separate shallow containers within 2 hours, for up to 4 days. Reheat the kefta to 165°F and crisp the bread fresh for each wrap.
