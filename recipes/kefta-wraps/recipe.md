@@ -41,7 +41,7 @@ macros: { calories: 425, protein: 49, carbs: 40, fat: 10 }
 ### Red cabbage salad
 - 1.5 lb | red cabbage, shredded
 - 1 | red onion, thinly sliced
-- 2 | red chilies, thinly sliced
+- 2 | red chilies, thinly sliced, optional
 - 1/2 cup | parsley, chopped
 - 1/4 cup | dill, chopped
 - 1.5 | lemons, juiced
@@ -68,7 +68,7 @@ Bake for 12–15 minutes, then broil for 2–5 minutes until the top is golden. 
 Squeeze the grated cucumber dry in paper towels. Stir it into the yogurt with the garlic, lemon juice, dill, olive oil, and salt, then refrigerate until serving.
 
 ### Toss the salad
-Toss the cabbage, red onion, chilies, parsley, and dill with the lemon juice. Salt to taste.
+Toss the cabbage, red onion, parsley, dill, and chilies if using with the lemon juice. Salt to taste.
 
 ### Crisp the bread and wrap
 Bake the lavash at 400°F on a sheet pan for 2–3 minutes, until it spots brown but still bends. Spread with tzatziki, add 1–2 kefta strips, top with salad, and roll it up tight. Serve the extra salad alongside.
