@@ -4,7 +4,7 @@ lede: Lean chicken kefta baked on sheet pans and scored into strips, wrapped in 
 eyebrow: MEAL PREP / WRAPS
 tags: [meal-prep, chicken, high-protein]
 serves: "6"
-total_time: "1h"
+total_time: "2h 15m"
 hero: photos/hero.jpg
 satiety: 4
 serving: "1 wrap plus extra salad (about 16 oz)"
