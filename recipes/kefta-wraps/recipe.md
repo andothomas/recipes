@@ -52,6 +52,9 @@ macros: { calories: 425, protein: 49, carbs: 40, fat: 10 }
 
 ## Method
 
+### Chop the herbs
+Chop all the parsley and dill before anything else. Divide them into three bowls and set aside: parsley and dill for the kefta, dill for the tzatziki, and parsley and dill for the salad.
+
 ### Mix the kefta
 Heat the oven to 400°F. Squeeze the chopped yellow onion and bell pepper dry in paper towels. Combine them with the chicken, parsley, dill, garlic, tomato paste, spices, salt, pepper, and olive oil, and mix by hand for 2–3 minutes until sticky.
 
