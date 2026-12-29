@@ -59,10 +59,10 @@ Chop all the parsley and dill for the kefta, tzatziki, and salad, and set aside.
 Heat the oven to 400°F. Squeeze the chopped yellow onion and bell pepper dry in paper towels. Combine them with the chicken, parsley, dill, garlic, tomato paste, spices, salt, pepper, and olive oil, and mix by hand for 2–3 minutes until sticky.
 
 ### Press and score
-Press the mixture onto a sheet pan in a rectangle 1/2 inch thick, using two pans for a doubled batch. Score into 1-inch strips, then sprinkle the top with salt.
+Press the mixture onto a sheet pan in a rectangle 1/2 inch thick, using an XL sheet pan for a doubled batch. Score into 1-inch strips, then sprinkle the top with salt.
 
 ### Bake and broil
-Bake for 12–15 minutes, then broil for 2–5 minutes until the top is golden. If juice pools in the pan, pour it off and broil for 2 more minutes, until the chicken reads 165°F. With two pans, swap them halfway through the bake and broil one at a time.
+Bake for 12–15 minutes, then broil for 2–5 minutes until the top is golden. If juice pools in the pan, pour it off and broil for 2 more minutes, until the chicken reads 165°F.
 
 ### Make the tzatziki
 Squeeze the grated cucumber dry in paper towels. Stir it into the yogurt with the garlic, lemon juice, dill, olive oil, and salt, then refrigerate until serving.
