@@ -1,14 +1,14 @@
 ---
 title: Sheet pan chicken kefta wraps
-lede: Lean chicken kefta baked on sheet pans and scored into strips, wrapped in crisp whole-wheat lavash with tzatziki and a lemony red cabbage salad. A single batch makes 6 wraps at about 49 grams of protein each.
+lede: Lean chicken kefta baked on sheet pans and scored into strips, wrapped in crisp whole-wheat lavash with tzatziki and a lemony red cabbage salad. A single batch makes 6 wraps at about 43 grams of protein each.
 eyebrow: MEAL PREP / WRAPS
 tags: [meal-prep, chicken, high-protein]
 serves: "6"
 total_time: "2h 15m"
 hero: photos/hero.jpg
 satiety: 4
-serving: "1 wrap plus extra salad (about 16 oz)"
-macros: { calories: 425, protein: 49, carbs: 40, fat: 10 }
+serving: "1 wrap plus extra salad (about 15 oz)"
+macros: { calories: 365, protein: 43, carbs: 32, fat: 9 }
 ---
 
 ## Ingredients
@@ -48,7 +48,7 @@ macros: { calories: 425, protein: 49, carbs: 40, fat: 10 }
 - salt, to taste
 
 ### To serve
-- 6 | whole-wheat lavash or flatbreads
+- 3 | whole-wheat lavash sheets, cut in half
 
 ## Method
 
@@ -71,7 +71,7 @@ Squeeze the grated cucumber dry in paper towels. Stir it into the yogurt with th
 Toss the cabbage, red onion, parsley, dill, and chilies if using with the lemon juice. Salt to taste.
 
 ### Crisp the bread and wrap
-Bake the lavash at 400°F on a sheet pan for 2–3 minutes, until it spots brown but still bends. Spread with tzatziki, add 1–2 kefta strips, top with salad, and roll it up tight. Serve the extra salad alongside.
+Cut each lavash in half and bake at 400°F on a sheet pan for 2–3 minutes, until it spots brown but still bends. Spread each half with tzatziki, add 1–2 kefta strips, top with salad, and roll it up tight. Serve the extra salad alongside.
 
 ### Store the rest
 Refrigerate the kefta, tzatziki, and salad in separate shallow containers within 2 hours, for up to 4 days. Reheat the kefta to 165°F and crisp the bread fresh for each wrap.
