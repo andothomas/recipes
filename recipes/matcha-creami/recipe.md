@@ -14,7 +14,7 @@ macros: { calories: 155, protein: 22, carbs: 11, fat: 2 }
 ## Ingredients
 
 - 1.5 cups | fat-free Fairlife milk
-- 1 scoop | matcha protein powder
+- 1 scoop (about 1.4 oz) | Boba Tea Protein matcha latte powder
 - 1 tbsp | sugar-free instant vanilla pudding mix, dry
 - 1 pinch | salt
 
