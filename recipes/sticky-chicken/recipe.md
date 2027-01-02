@@ -4,7 +4,7 @@ lede: Bite-size chicken breast cooked in its own soy, honey, and garlic marinade
 eyebrow: MEAL PREP / BOWLS
 tags: [meal-prep, chicken, high-protein]
 serves: "6"
-total_time: "1h"
+total_time: "1h 30m"
 hero: photos/hero.jpg
 satiety: 4
 serving: "1 bowl (about 16 oz)"
