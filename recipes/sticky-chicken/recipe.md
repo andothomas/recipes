@@ -1,6 +1,6 @@
 ---
 title: Sweet sticky chicken rice with broccoli
-lede: Bite-size chicken breast cooked in its own soy, honey, and garlic marinade until the glaze clings, over brown jasmine rice with roasted broccoli. A single batch makes 6 bowls at about 44 grams of protein each.
+lede: Bite-size chicken breast cooked in its own soy, honey, and garlic marinade until the glaze clings, over white rice with roasted broccoli. A single batch makes 6 bowls at about 44 grams of protein each.
 eyebrow: MEAL PREP / BOWLS
 tags: [meal-prep, chicken, high-protein]
 serves: "6"
@@ -8,7 +8,7 @@ total_time: "1h 30m"
 hero: photos/hero.jpg
 satiety: 4
 serving: "1 bowl (about 16 oz)"
-macros: { calories: 565, protein: 44, carbs: 74, fat: 10 }
+macros: { calories: 565, protein: 44, carbs: 76, fat: 9 }
 ---
 
 ## Ingredients
@@ -25,7 +25,7 @@ macros: { calories: 565, protein: 44, carbs: 74, fat: 10 }
 - 1.5 tsp | neutral oil
 
 ### Rice
-- 2 cups | brown jasmine rice, dry
+- 2 cups | white rice, dry
 
 ### Broccoli
 - 2 lb | broccoli crowns
@@ -39,7 +39,7 @@ macros: { calories: 565, protein: 44, carbs: 74, fat: 10 }
 ## Method
 
 ### Start the rice
-Rinse the rice, then cook it on the brown rice cycle or according to package directions. Heat the oven to 425°F.
+Rinse the rice, then cook it on the white rice cycle or according to package directions. Heat the oven to 425°F.
 
 ### Marinate the chicken
 Cut the chicken into bite-size pieces. Stir together the soy sauce, oyster sauce, garlic, brown sugar, honey, rice vinegar, and sesame oil in a large bowl. Add the chicken, turn to coat, and marinate for 15 minutes.
